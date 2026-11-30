@@ -1,6 +1,6 @@
 # Website Profil Perusahaan & CRUD REST API (PT Makmur Jaya)
 
-Proyek ini dibuat untuk memenuhi tugas mata kuliah **Pemrograman Web**, yang mencakup pengembangan **Website Profil Perusahaan (Project 1)** menggunakan PHP, MySQL, Bootstrap 5, dan JavaScript, serta **CRUD REST API (Project 2)** yang terintegrasi dalam satu repository.
+Proyek ini dibuat untuk memenuhi tugas Uts mata kuliah **Pemrograman Web**, yang mencakup pengembangan **Website Profil Perusahaan (Project 1)** menggunakan PHP, MySQL, Bootstrap 5, dan JavaScript, serta **CRUD REST API (Project 2)** yang terintegrasi dalam satu repository.
 
 ---
 
