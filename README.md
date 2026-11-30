@@ -54,9 +54,29 @@ uts_pemrograman_web/
 ## Berikut screenshots dari setiap tahapan
 
 ### 1. Halaman Utama (`index.php`)
-![Halaman Utama](screenshots/halaman-utama.jpg)
+![Halaman Utama](screenshots/halaman-utama.PNG)
 
-### 2. Halaman Dashboard (`dashboard.php`)
+### 2. Halaman Login (`login.php`)
 ![Halaman Dashboard](screenshots/halaman-dashboard.PNG)
 
+### 3. Halaman Register (`Register.php`)
+![Halaman Dashboard](screenshots/halaman-register.PNG)
+
+### 4. Halaman Dashboard (`dashboard.php`)
+![Halaman Dashboard](screenshots/halaman-dashboard.PNG)
+
+### 5. Halaman Detail (`detail.php`)
+![Halaman Dashboard](screenshots/halaman-detail.PNG)
+
+### 6. Halaman GET DATA
+![Halaman Get Data](screenshots/halaman-informasi-data.PNG)
+
+### 7. Halaman POST DATA
+![Halaman Post Data](screenshots/halaman-tambah-data.PNG)
+
+### 8. Halaman PUT DATA
+![Halaman Put Data](screenshots/halaman-update-data.PNG)
+
+### 9. Halaman DELETE DATA
+![Halaman Delete Data](screenshots/halaman-delete-data.PNG)
 ---
