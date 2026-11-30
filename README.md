@@ -47,6 +47,9 @@ uts_pemrograman_web/
 ├── dashboard.php                 # Halaman Menu Utama (Dashboard setelah login)
 ├── logout.php                    # Proses Logout / Hapus Session
 └── README.md                     # Dokumentasi Proyek
+```
+
+---
 
 ## Berikut screenshots dari setiap tahapan
 
@@ -55,3 +58,5 @@ uts_pemrograman_web/
 
 ### 2. Halaman Dashboard (`dashboard.php`)
 ![Halaman Dashboard](screenshots/halaman-dashboard.PNG)
+
+---
